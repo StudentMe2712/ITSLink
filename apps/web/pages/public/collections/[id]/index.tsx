@@ -110,10 +110,10 @@ export default function PublicCollections() {
       >
         {collection && (
           <Head>
-            <title>{collection.name} | Linkwarden</title>
+            <title>{collection.name} | ITSLink</title>
             <meta
               property="og:title"
-              content={`${collection.name} | Linkwarden`}
+              content={`${collection.name} | ITSLink`}
               key="title"
             />
           </Head>
@@ -313,7 +313,7 @@ export default function PublicCollections() {
             )}
 
             {/* <p className="text-center text-neutral">
-        List created with <span className="text-black">Linkwarden.</span>
+        List created with <span className="text-black">ITSLink.</span>
         </p> */}
           </div>
         </div>

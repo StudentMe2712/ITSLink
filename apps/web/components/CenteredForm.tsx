@@ -28,7 +28,7 @@ export default function CenteredForm({
             src={"/linkwarden_light.png"}
             width={640}
             height={136}
-            alt="Linkwarden"
+            alt="ITSLink"
             className="h-12 w-auto mx-auto"
           />
         ) : (
@@ -36,7 +36,7 @@ export default function CenteredForm({
             src={"/linkwarden_dark.png"}
             width={640}
             height={136}
-            alt="Linkwarden"
+            alt="ITSLink"
             className="h-12 w-auto mx-auto"
           />
         )}

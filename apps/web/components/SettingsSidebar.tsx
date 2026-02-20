@@ -147,7 +147,7 @@ export default function SettingsSidebar({ className }: { className?: string }) {
             <p className="truncate w-full pr-7">{t("github")}</p>
           </div>
         </Link>
-        <Link href="https://twitter.com/LinkwardenHQ" target="_blank">
+        <Link href="https://twitter.com/ITSLinkHQ" target="_blank">
           <div
             className={`hover:bg-neutral/20 duration-100 py-2 px-2 cursor-pointer flex items-center gap-2 w-full rounded-md h-8`}
           >

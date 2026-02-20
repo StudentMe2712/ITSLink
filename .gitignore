@@ -57,3 +57,11 @@ prisma/dev.db
 .turbo
 
 service-account-file.json
+node_modules
+.env
+.next
+pgdata
+meili_data
+data
+dist
+coverage
