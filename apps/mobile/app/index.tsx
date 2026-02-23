@@ -29,12 +29,12 @@ export default function HomeScreen() {
             className="w-[120px] h-[120px] mx-auto"
           />
           <Text className="text-base-100 text-4xl font-semibold mt-7 mx-auto">
-            Linkwarden
+            ITSLink
           </Text>
         </View>
         <View>
           <Text className="text-base-100 text-xl text-center font-semibold mx-4 mt-3">
-            Welcome to the official mobile app for Linkwarden!
+            Welcome to the official mobile app for ITSLink!
           </Text>
 
           <Text className="text-base-100 text-xl text-center mx-4 mt-3">

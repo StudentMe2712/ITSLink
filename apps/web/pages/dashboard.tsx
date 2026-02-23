@@ -81,7 +81,7 @@ const Page: NextPageWithLayout = () => {
       user &&
       user.id &&
       user.referredBy === null &&
-      // if user is using Linkwarden for more than 3 days
+      // if user is using ITSLink for more than 3 days
       new Date().getTime() - new Date(user.createdAt).getTime() >
         3 * 24 * 60 * 60 * 1000
     ) {

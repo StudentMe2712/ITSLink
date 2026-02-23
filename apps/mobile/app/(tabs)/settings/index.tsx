@@ -220,7 +220,7 @@ export default function SettingsScreen() {
         </View>
 
         <Text className="mx-auto text-sm text-neutral">
-          Linkwarden for {Platform.OS === "ios" ? "iOS" : "Android"}{" "}
+          ITSLink for {Platform.OS === "ios" ? "iOS" : "Android"}{" "}
           {nativeApplicationVersion}
         </Text>
       </ScrollView>

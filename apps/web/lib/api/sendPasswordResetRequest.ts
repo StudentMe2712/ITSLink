@@ -30,11 +30,11 @@ export default async function sendPasswordResetRequest(
 
   transporter.sendMail({
     from: {
-      name: "Linkwarden",
+      name: "ITSLink",
       address: process.env.EMAIL_FROM as string,
     },
     to: email,
-    subject: "Linkwarden: Reset password instructions",
+    subject: "ITSLink: Reset password instructions",
     html: emailTemplate({
       user,
       url: `${process.env.BASE_URL}/auth/reset-password?token=${token}`,

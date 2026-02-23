@@ -144,7 +144,7 @@ export default async function deleteUserById(
             await transporter.sendMail({
               from: process.env.EMAIL_FROM,
               to: "hello@linkwarden.app",
-              subject: "Linkwarden User Cancellation",
+              subject: "ITSLink User Cancellation",
               text: `User: ${user.email}\nFeedback: ${
                 body.cancellation_details?.feedback || "N/A"
               }\nComment: ${

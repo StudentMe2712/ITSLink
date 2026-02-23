@@ -58,7 +58,7 @@ export default function AddLinkSheet() {
           variant="accent"
           className="mb-2"
         >
-          <Text className="text-white">Save to Linkwarden</Text>
+          <Text className="text-white">Save to ITSLink</Text>
         </Button>
 
         <Button

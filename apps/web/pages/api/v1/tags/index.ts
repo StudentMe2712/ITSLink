@@ -21,7 +21,7 @@ export default async function tags(req: NextApiRequest, res: NextApiResponse) {
     if (process.env.NEXT_PUBLIC_DEMO === "true")
       return res.status(400).json({
         response:
-          "This action is disabled because this is a read-only demo of Linkwarden.",
+          "This action is disabled because this is a read-only demo of ITSLink.",
       });
 
     const dataValidation = PostTagSchema.safeParse(req.body);
@@ -45,7 +45,7 @@ export default async function tags(req: NextApiRequest, res: NextApiResponse) {
     if (process.env.NEXT_PUBLIC_DEMO === "true")
       return res.status(400).json({
         response:
-          "This action is disabled because this is a read-only demo of Linkwarden.",
+          "This action is disabled because this is a read-only demo of ITSLink.",
       });
 
     const tags = await bulkTagDelete(user.id, req.body);

@@ -8,7 +8,6 @@ import { useCollections } from "@linkwarden/router/collections";
 import { useTags } from "@linkwarden/router/tags";
 import TagListing from "./TagListing";
 import { Button } from "./ui/button";
-import { useUser } from "@linkwarden/router/user";
 import Image from "next/image";
 import {
   Tooltip,
@@ -46,8 +45,6 @@ export default function Sidebar({
   const [active, setActive] = useState("");
 
   const router = useRouter();
-
-  const { data: user } = useUser();
 
   useEffect(() => {
     localStorage.setItem("tagDisclosure", tagDisclosure ? "true" : "false");
@@ -92,26 +89,23 @@ export default function Sidebar({
               onClick={() => router.push("/dashboard")}
               priority
             />
-          ) : user?.theme === "light" ? (
-            <Image
-              src={"/linkwarden_light.png"}
-              width={640}
-              height={136}
-              alt="ITSLink"
-              className="h-9 w-auto cursor-pointer"
-              onClick={() => router.push("/dashboard")}
-              priority
-            />
           ) : (
-            <Image
-              src={"/linkwarden_dark.png"}
-              width={640}
-              height={136}
-              alt="ITSLink"
-              className="h-9 w-auto cursor-pointer"
+            <div
+              className="flex items-center gap-2 cursor-pointer select-none"
               onClick={() => router.push("/dashboard")}
-              priority
-            />
+            >
+              <Image
+                src={"/icon.png"}
+                width={128}
+                height={128}
+                alt="ITSLink Icon"
+                className="h-8 w-8"
+                priority
+              />
+              <span className="text-3xl font-semibold leading-none text-base-content">
+                ITSLink
+              </span>
+            </div>
           )}
 
           {!sidebarIsCollapsed && (

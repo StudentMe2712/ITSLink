@@ -52,7 +52,7 @@ export default async function verifyUser({
   ) {
     res.status(401).json({
       response:
-        "Email not verified, please verify your email to continue using Linkwarden.",
+        "Email not verified, please verify your email to continue using ITSLink.",
     });
     return null;
   }
